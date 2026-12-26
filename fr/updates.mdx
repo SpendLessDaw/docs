@@ -1,29 +1,50 @@
 ---
-title: "Mettre à jour SpendLess"
-description: "Installer une nouvelle version et découvrir les nouveautés."
+title: "Mettre à jour SpendLess et choisir un canal"
+sidebarTitle: "Mises à jour"
+description: "Vérifiez votre version de SpendLess, activez les mises à jour automatiques sur Mac et découvrez comment tester les projets Ableton Live en bêta."
+keywords: ["Stable", "Public beta", "Ableton Live", "mise à jour automatique"]
 ---
 
-SpendLess vous informe lorsqu'une nouvelle version est disponible. Comparez aussi votre version dans **Settings → About** avec le [changelog du site](https://spendlessdaw.app/changelog).
+Vérifiez votre version dans **Settings → About** et comparez-la aux [notes de version](https://spendlessdaw.app/changelog). Gardez une [sauvegarde](/fr/backups) récente avant la mise à jour.
+
+## Installer une mise à jour
+
+Depuis [SpendLess 1.4.2](https://spendlessdaw.app/changelog/440961142), l’application recherche les mises à jour au démarrage puis toutes les six heures sur macOS et Windows. SpendLess les télécharge automatiquement. Enregistrez votre travail puis choisissez **Restart** pour les installer ou **Later** pour terminer votre session.
 
 <Tabs>
-<Tab title="macOS">
-L'installation des mises à jour reste **manuelle** tant que l'app n'est pas signée Developer ID et notariée.
+  <Tab title="macOS">
+    Avec la **version 1.4.1 ou une version antérieure**, installez la version stable manuellement une dernière fois. Il vous faut macOS 13 ou ultérieur.
 
-1. Choisissez **Download update**, ou téléchargez l'installeur sur le site.
-2. Enregistrez votre travail et quittez SpendLess.
-3. Ouvrez le nouveau **.dmg**.
-4. Glissez SpendLess dans **Applications** et remplacez l'ancienne app.
-5. Relancez et vérifiez la version.
+    1. [Téléchargez la version stable pour macOS](https://spendlessdaw.app/fr/telecharger).
+    2. Enregistrez votre travail et quittez SpendLess.
+    3. Ouvrez le fichier `.dmg` et faites glisser **SpendLess** dans **Applications** pour remplacer l’ancienne app.
+    4. Relancez SpendLess et vérifiez **Settings → About**. À partir de la version 1.4.2, les prochaines mises à jour peuvent s’installer automatiquement.
 
-Si un message de sécurité réapparaît, suivez [l'installation](/fr/installation). Vérifiez l'autorisation Accessibilité si la détection ne fonctionne plus.
-</Tab>
-<Tab title="Windows">
-Windows prend en charge les mises à jour automatiques. Suivez les messages dans l'app et enregistrez votre travail avant le redémarrage. En cas d'échec, récupérez l'installeur actuel sur le [site officiel](https://spendlessdaw.app/#download).
-</Tab>
+    Si SpendLess ne détecte plus les projets FL Studio, [vérifiez l’autorisation Accessibilité](/fr/detection).
+  </Tab>
+  <Tab title="Windows">
+    Les mises à jour automatiques étaient déjà disponibles avant la version 1.4.2. Si une mise à jour stable échoue, [téléchargez la version stable pour Windows](https://spendlessdaw.app/fr/telecharger) puis suivez le [guide d’installation](/fr/installation).
+  </Tab>
 </Tabs>
 
-## Avant un changement important
-Gardez une [sauvegarde récente](/fr/backups), notamment avant une réinstallation ou un changement d'ordinateur. Remplacer l'application est différent de supprimer les projets ou de réinitialiser les données.
+## Choisir entre Stable et Public beta
 
-## Et ensuite ?
-**Ableton Live est prévu pour plus tard**, sans date annoncée. La priorité actuelle est une app FL Studio stable, fiable et découverte par davantage de producteurs. [Lire la FAQ](/fr/faq).
+Les deux canaux prennent en charge les projets FL Studio (`.flp`). La version stable 1.4.2 ne gère pas les sets Ableton Live (`.als`). Pour tester Live, choisissez **Public beta** à partir de la [version 1.5.0-beta.1](https://spendlessdaw.app/changelog/442102506).
+
+<Warning>
+  Si vous revenez au canal **Stable**, la bêta reste installée jusqu’à la sortie d’une version stable plus récente. Si vos sessions nécessitent une version stable, conservez le canal **Stable**.
+</Warning>
+
+1. Conservez une sauvegarde indépendante de vos projets et de leurs samples. Utilisez des copies pour les tests.
+2. À partir de SpendLess 1.4.2, ouvrez **Settings → Advanced → Updates** et choisissez un canal. Aucun compte n’est nécessaire.
+3. Si une mise à jour est prête à être installée, lisez la confirmation avant de changer de canal. Redémarrez SpendLess pour appliquer votre choix.
+4. Après la mise à jour, vérifiez la version installée dans **Settings → About**.
+
+## Tester un set Ableton Live
+
+Dans la version **1.5.0-beta.1**, configurez Ableton Live dans **Settings → DAWs**. Importez une copie d’un set `.als` que vous connaissez bien. Ouvrez-la dans Live, vérifiez le son et les chemins des samples, puis enregistrez, fermez et rouvrez la copie.
+
+- SpendLess collecte les samples dont il reconnaît les références et met à jour leurs chemins. Les autres références conservent leur chemin d’origine. Le set peut donc dépendre de fichiers extérieurs à son dossier.
+- Pour créer un set par défaut, SpendLess utilise un modèle compatible de votre installation de Live. L’application ne fournit aucun fichier `base.als`. Vous pouvez aussi importer votre propre modèle.
+
+La compatibilité, la recherche des samples et la réouverture des sets restent à tester sur différentes versions de Live sous Windows et macOS. Consultez le [guide de test d’Ableton Live](https://spendlessdaw.app/fr/ableton-live).

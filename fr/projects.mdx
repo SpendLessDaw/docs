@@ -1,29 +1,38 @@
 ---
-title: "Retrouver et organiser vos projets"
-description: "Utiliser les cartes, la recherche, les détails, les images et la duplication."
+title: "Retrouver et organiser vos projets FL Studio"
+sidebarTitle: "Projets"
+description: "Classez vos morceaux par catégorie dans SpendLess, écoutez un aperçu et vérifiez le tempo, les samples et les plugins avant d’ouvrir FL Studio."
+keywords: ["catégories", "BPM", "détails du projet"]
 ---
 
 **Home** permet de reprendre un morceau récent. **Projects** affiche votre bibliothèque. Un titre reconnaissable, une couleur et une icône aident à retrouver une idée.
 
 ## Retrouver un morceau
-Utilisez la recherche par nom et le tri. Les cartes affichent des informations enregistrées, comme le BPM, la dernière modification et le temps de travail. Ce n'est pas un suivi en direct de votre session.
+Utilisez la recherche par nom et le tri. Sélectionnez une carte pour consulter les détails, les plugins et l’aperçu audio dans le panneau latéral. Si vous avez activé l’ouverture directe dans **Preferences**, un clic ouvre le projet dans FL Studio.
 
-Ouvrez le menu d'un projet par clic droit ou avec son bouton de menu :
+Un clic droit sur le projet ou son bouton de menu donne accès aux actions suivantes.
 
 | Action | Résultat |
 | --- | --- |
 | **Details** | BPM, genre, nombre de samples, temps de travail, dates, plugins et version FL Studio. |
-| **Edit** | Titre, artiste, BPM, genre, description, icône, couleur et médias associés. |
+| **Edit** | Titre, artiste, genre, description, icône, couleur et médias associés. |
 | **Duplicate** | Une copie indépendante pour essayer un nouvel arrangement. |
 | **Update project** | Relit le fichier enregistré et actualise les informations et samples. |
 | **Open folder** | Ouvre le dossier dans le Finder ou l'Explorateur. |
 
 Enregistrez et fermez le projet dans FL Studio avant de le modifier, dupliquer, exporter ou restaurer. Certaines actions sont désactivées lorsqu'il est détecté comme ouvert.
 
+Depuis la [version 1.4.2](https://spendlessdaw.app/changelog/440961142), **Edit** conserve le tempo d’un projet existant. Pour le changer, modifiez le BPM dans FL Studio, enregistrez et fermez le projet, puis choisissez **Update project**.
+
 ## Donner une identité à vos idées
 Dans **Edit**, choisissez une couleur et une icône, ajoutez une image et une description courte : « voix à enregistrer », « mix à faire écouter ». Un [aperçu audio](/fr/audio-previews) permet d'entendre le morceau sans charger FL Studio.
 
-## Catégories du nouveau design
-<Info>Les onglets de catégories font partie de l'interface à venir et ne sont pas inclus dans la version publique 1.3.5. Si votre version les propose, utilisez **Category** dans le menu du projet, puis les onglets pour filtrer. **Unsorted** correspond aux projets sans catégorie.</Info>
+## Classer les projets par catégorie
+
+Depuis la [version 1.4.0](https://spendlessdaw.app/changelog/420338997), attribuez une catégorie depuis l’éditeur ou le menu contextuel du projet. Affichez les catégories dans la barre latérale ou sous forme d’onglets. **Unsorted** regroupe les projets sans catégorie.
+
+Un nouveau projet reprend la catégorie active. Un duplicata conserve celle de l’original. Si vous supprimez une catégorie, ses projets restent dans la bibliothèque. Le classement reste local à votre ordinateur.
+
+Pour organiser aussi les dossiers et nommer vos versions, consultez le [guide d’organisation des projets FL Studio](https://spendlessdaw.app/fr/guides/organiser-projets-fl-studio).
 
 Pour ranger un projet terminé, [archivez-le](/fr/archives). Pour partager une copie, [exportez-le](/fr/export-projects).

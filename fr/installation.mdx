@@ -1,64 +1,51 @@
 ---
-title: "Installer SpendLess"
-description: "Télécharger et ouvrir SpendLess sur Windows ou macOS, y compris les messages de sécurité."
+title: "Installer SpendLess sur macOS ou Windows"
+sidebarTitle: "Installation"
+description: "Téléchargez la version signée de SpendLess, activez la détection des projets FL Studio sur Mac et vérifiez les alertes de macOS ou Windows."
+keywords: ["DMG", "SmartScreen", "Developer ID", "Accessibilité"]
 ---
 
-Téléchargez l'installeur depuis le [site officiel SpendLess](https://spendlessdaw.app/#download). **FL Studio doit aussi être installé** pour ouvrir et modifier vos morceaux.
+[Téléchargez la version stable de SpendLess](https://spendlessdaw.app/fr/telecharger) pour votre ordinateur. Vous avez besoin de FL Studio pour ouvrir et modifier les projets `.flp`.
 
 <Tabs>
-<Tab title="macOS">
-La version actuelle nécessite **macOS 13 ou ultérieur**. Le téléchargement universel fonctionne sur les Mac Intel et Apple silicon.
+  <Tab title="macOS">
+    Le fichier universel convient aux Mac Intel et Apple silicon sous **macOS 13 ou ultérieur**. Depuis [SpendLess 1.4.1](https://spendlessdaw.app/changelog/429931766), l’app est signée avec un certificat Developer ID et notariée par Apple.
 
-<Steps>
-<Step title="Installer">
-Ouvrez le fichier **.dmg** téléchargé, puis glissez **SpendLess** dans **Applications**.
-</Step>
-<Step title="Ouvrir">
-Lancez SpendLess depuis Applications. L'app n'est pas encore signée avec un certificat Developer ID ni notariée : macOS peut bloquer le premier lancement.
-</Step>
-<Step title="Autoriser votre téléchargement officiel">
-Si macOS ne peut pas vérifier le développeur ou l'app, ouvrez **Réglages Système → Confidentialité et sécurité**. Retrouvez le message concernant SpendLess et choisissez **Ouvrir quand même**, si proposé, puis confirmez. Faites-le uniquement pour le téléchargement officiel que vous avez choisi d'installer.
-</Step>
-<Step title="Autoriser la détection">
-Dans **Confidentialité et sécurité → Accessibilité**, activez **SpendLess**. L'app peut alors lire les titres des fenêtres FL Studio pour reconnaître le projet ouvert. Relancez SpendLess si nécessaire.
-</Step>
-</Steps>
+    <Steps>
+      <Step title="Installer l’app">
+        Ouvrez le fichier `.dmg` et faites glisser **SpendLess** dans **Applications**. Lancez SpendLess depuis ce dossier.
+      </Step>
+      <Step title="Configurer la détection des projets">
+        Pour reconnaître le projet ouvert, SpendLess lit le titre de la fenêtre de FL Studio. Activez **SpendLess** dans **Réglages Système → Confidentialité et sécurité → Accessibilité**. Relancez SpendLess si la [détection](/fr/detection) ne se met pas à jour.
+      </Step>
+    </Steps>
 
-Consultez [le guide Apple](https://support.apple.com/fr-fr/102445). Si le message parle d'une app endommagée ou d'un logiciel malveillant, arrêtez et [demandez de l'aide](/fr/troubleshooting#demander-de-laide).
+    Vous utilisez encore la version **1.4.1 ou une version antérieure** ? [Installez le DMG une dernière fois](/fr/updates) pour activer les mises à jour automatiques.
+  </Tab>
+  <Tab title="Windows">
+    Depuis [SpendLess 1.4.2](https://spendlessdaw.app/changelog/440961142), l’application Windows et ses programmes d’installation et de désinstallation sont signés et horodatés.
 
-### Mettre à jour sur macOS
+    <Steps>
+      <Step title="Vérifier le fichier">
+        Téléchargez le fichier `.exe` pour Windows depuis le site officiel. Si une alerte apparaît, interrompez l’installation et vérifiez le message.
+      </Step>
+      <Step title="Installer l’application">
+        Ouvrez le programme d’installation, suivez les instructions, puis lancez SpendLess.
+      </Step>
+    </Steps>
 
-SpendLess vous prévient lorsqu'une nouvelle version est disponible. Choisissez **Download update**, quittez SpendLess, ouvrez le nouveau **.dmg**, puis glissez SpendLess dans **Applications** pour remplacer la version précédente. Les mises à jour macOS sont manuelles ; l'app ne les installe pas à votre place.
-</Tab>
-<Tab title="Windows">
-<Steps>
-<Step title="Télécharger">
-Choisissez **Download for Windows** sur le site pour télécharger le fichier **.exe** depuis les [releases officielles SpendLess](https://github.com/SpendLessDaw/spendless-releases).
-
-Votre navigateur peut signaler que ce fichier est rarement téléchargé. Vérifiez qu'il provient du site ou du dépôt officiel. Si vous faites confiance à ce téléchargement, utilisez l'option du navigateur pour conserver le fichier. Le texte varie selon le navigateur ; cette capture est un exemple.
-
-<Frame caption="Exemple d'avertissement du navigateur lors du téléchargement">
-  <img src="https://spendlessdaw.app/help-illus/download-suspicious-spendless-app.png" alt="Avertissement du navigateur avec l'option pour conserver l'installeur SpendLess" />
-</Frame>
-</Step>
-<Step title="Vérifier SmartScreen">
-SpendLess n'est pas encore signé avec un certificat d'éditeur reconnu. Si **Windows a protégé votre ordinateur** apparaît pour votre téléchargement officiel, choisissez **Informations complémentaires**, vérifiez l'app, puis **Exécuter quand même** si disponible.
-
-<Frame caption="Exemple d'avertissement Windows SmartScreen">
-  <img src="https://spendlessdaw.app/help-illus/install-suspicious-spendless-app.png" alt="Avertissement SmartScreen et options Informations complémentaires et Exécuter quand même" />
-</Frame>
-</Step>
-<Step title="Terminer">
-Suivez l'installation, ouvrez SpendLess et terminez la configuration initiale.
-</Step>
-</Steps>
-
-Si cette option manque sur un ordinateur administré, contactez son administrateur. Ne désactivez pas la sécurité Windows. [En savoir plus sur SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
-</Tab>
+    [Microsoft Defender SmartScreen](https://learn.microsoft.com/fr-fr/windows/apps/package-and-deploy/smartscreen-reputation) vérifie la réputation du fichier téléchargé. Un nouveau fichier peut déclencher une alerte même s’il est signé.
+  </Tab>
 </Tabs>
+
+## Si le système bloque le téléchargement ou l’application
+
+<Warning>
+  Si le système ne peut pas vérifier l’éditeur, signale un fichier endommagé ou détecte un logiciel malveillant, arrêtez l’installation. Laissez les protections de votre ordinateur activées.
+</Warning>
+
+Vérifiez la provenance du fichier et le texte de l’alerte. Sur Mac, [Apple explique chaque type de message](https://support.apple.com/fr-fr/102445). En cas de doute, [demandez de l’aide](/fr/troubleshooting#demander-de-l’aide) en précisant la version du système et le message exact. Sur un ordinateur géré, contactez votre administrateur.
 
 ## Premier lancement
 
-Suivez la configuration pour localiser FL Studio et choisir où stocker vos projets. Importez ensuite un projet existant ou créez-en un nouveau.
-
-Continuez avec [votre premier projet](/fr/first-project), ou consultez [les mises à jour](/fr/updates) si l'app est déjà installée.
+Suivez les instructions pour localiser FL Studio et choisir le dossier de vos projets. Vous pouvez ensuite [importer votre premier projet](/fr/first-project).
